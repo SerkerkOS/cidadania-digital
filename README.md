@@ -1,11 +1,14 @@
+# cidadania digital (Copy)
 
-  # cidadania digital (Copy)
+Projeto científico sobre Tecnologias Digitais e Participação Cidadã no Ceará.
 
-  This is a code bundle for cidadania digital (Copy). The original project is available at https://www.figma.com/design/g0kJXIGAQiSdd6oRSPwYRk/cidadania-digital--Copy-.
+## Como rodar
 
-  ## Running the code
+```bash
+npm install
+npm run dev
+```
 
-  Run `npm i` to install the dependencies.
+## Deploy
 
-  Run `npm run dev` to start the development server.
-  
+O projeto está configurado para Cloudflare Pages com Supabase como banco de dados.
